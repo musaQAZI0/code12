@@ -1,0 +1,19 @@
+# Core dependencies for SSP project
+openai>=1.0.0
+python-dotenv>=0.19.0
+tqdm>=4.62.0
+
+# NLP and ML
+sentence-transformers>=2.2.0
+scikit-learn>=1.0.0
+spacy>=3.4.0
+numpy>=1.21.0
+
+# Data processing
+pandas>=1.3.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Web/Template rendering
+jinja2>=3.0.0

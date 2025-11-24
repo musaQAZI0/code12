@@ -1,0 +1,21 @@
+item_id,question,domain,reverse_key
+Q01,How often do you feel discomfort in your eyes after using a screen for a long time?,Functional Impact,True
+Q02,How much do you think your diet affects your eye health?,Lifestyle & Systemic Health Modulators,True
+Q03,How frequently do you notice your symptoms worsen when in air-conditioned environments?,Environmental & Behavioral Modulators,True
+Q04,How much do you worry about the safety of using eye products during your pregnancy?,Lifestyle & Systemic Health Modulators,True
+Q05,How frequently do you notice your eyes feeling better after using a humidifier?,Environmental & Behavioral Modulators,True
+Q06,How frequently do you experience blurred vision during the day?,Ocular Symptoms,True
+Q07,How much does eye discomfort affect your ability to focus on tasks?,Functional Impact,True
+Q08,How often do you feel the need to use artificial tears or eye drops?,Environmental & Behavioral Modulators,True
+Q09,How much do you think your hydration levels affect your eye comfort?,Lifestyle & Systemic Health Modulators,True
+Q10,How often do you feel your eyes are irritated after being outside in windy conditions?,Environmental & Behavioral Modulators,True
+Q11,How often do you find yourself blinking more than usual?,Ocular Symptoms,True
+Q12,How frequently do you notice your eyes feeling better after consuming omega-3 rich foods?,Lifestyle & Systemic Health Modulators,True
+Q13,How often do you feel your eyes are more comfortable when you are well-rested?,Lifestyle & Systemic Health Modulators,True
+Q14,How frequently do you experience a feeling of heaviness in your eyelids?,Ocular Symptoms,True
+Q15,How often do you find yourself squinting to see better?,Ocular Symptoms,True
+Q16,How frequently do you notice redness in your eyes throughout the day?,Ocular Symptoms,True
+Q17,How frequently do you take breaks from screen time to rest your eyes?,Functional Impact,True
+Q18,How often do you feel the need to rub your eyes to relieve discomfort?,Ocular Symptoms,True
+Q19,How much do you think your overall health impacts your eye comfort?,Lifestyle & Systemic Health Modulators,True
+Q20,How often do you feel a gritty sensation in your eyes?,Ocular Symptoms,True
